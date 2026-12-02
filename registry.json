@@ -961,8 +961,8 @@
     "category": "Developer Tools & AI",
     "path": "skills/hf-cli",
     "tags": ["hf-cli", "developer-tools-ai"],
-    "files": [".hf-skill-manifest.json", "SKILL.md"],
-    "hash": "e8ddbbad9010c14c2cbec8ad1bbc5a19b83bf14d8a9e2c454636ae393c0c874c"
+    "files": ["SKILL.md"],
+    "hash": "525595a16e5a18ff10e5722111f6de07f7f732d9a4cc726659ee9f5040d4905e"
   },
   {
     "name": "hookify",
