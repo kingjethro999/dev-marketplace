@@ -93,18 +93,23 @@ test("CLI add --dry-run previews installation without writing files", () => {
   }
 });
 
-test("CLI list --json and categories --json output valid JSON containing all 133 skills", () => {
+test("CLI list --json and categories --json output valid JSON containing all 216 skills", () => {
+  const expectedCount = fs
+    .readdirSync(path.resolve(__dirname, "../skills"), { withFileTypes: true })
+    .filter((d) => d.isDirectory() && !d.name.startsWith(".")).length;
+  assert.equal(expectedCount, 216);
+
   const listRes = runCli(["list", "--json"]);
   assert.equal(listRes.status, 0);
   const skills = JSON.parse(listRes.stdout);
   assert.equal(Array.isArray(skills), true);
-  assert.equal(skills.length, 133);
+  assert.equal(skills.length, expectedCount);
 
   const catRes = runCli(["categories", "--json"]);
   assert.equal(catRes.status, 0);
   const cats = JSON.parse(catRes.stdout);
   const total = Object.values(cats).reduce((a, b) => a + b, 0);
-  assert.equal(total, 133);
+  assert.equal(total, expectedCount);
 });
 
 test("CLI help does not reference nonexistent code-review skill or stale 120+ count", () => {

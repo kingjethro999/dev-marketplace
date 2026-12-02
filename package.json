@@ -1,7 +1,7 @@
 {
   "name": "dev-marketplace",
   "version": "1.0.0",
-  "description": "Open Developer Marketplace — 133+ curated AI agent skills, connectors, design systems, and workflow tools",
+  "description": "Open Developer Marketplace — 216+ curated AI agent skills, connectors, design systems, and workflow tools",
   "main": "bin/cli.js",
   "bin": {
     "dev-marketplace": "./bin/cli.js"

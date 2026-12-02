@@ -1013,7 +1013,7 @@ function cmdCategories(args, registry) {
 }
 
 function cmdHelp(registry = []) {
-  const countLabel = registry.length > 0 ? `${registry.length}` : "133+";
+  const countLabel = registry.length > 0 ? `${registry.length}` : "216+";
   console.log(`
 ${c.bold}${c.cyan}Dev Marketplace CLI${c.reset} ${c.dim}v${PKG.version}${c.reset}
 ${countLabel} Curated AI Agent Skills & Connectors for Developers
