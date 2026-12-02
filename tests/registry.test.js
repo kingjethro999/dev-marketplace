@@ -13,6 +13,7 @@ const {
 const {
   buildRegistry,
   buildClaudeMarketplace,
+  inferCategory,
 } = require("../scripts/build-registry");
 
 function makeTempDir(prefix) {
@@ -251,4 +252,14 @@ test("buildClaudeMarketplace builds valid Claude Code marketplace schema from en
     category: "Design & UI",
     keywords: ["alpha-skill", "design-ui"],
   });
+});
+
+test("inferCategory maps curated skills accurately while respecting frontmatter and existing categories", () => {
+  assert.equal(inferCategory("gsap-web"), "Video & Motion");
+  assert.equal(inferCategory("frontend-design"), "Design & UI");
+  assert.equal(inferCategory("vercel-firewall"), "Code Review & Quality");
+  assert.equal(inferCategory("vercel-cli"), "Engineering & Workflow");
+  assert.equal(inferCategory("vercel-connect"), "Connectors & LSP");
+  assert.equal(inferCategory("neon-postgres"), "Developer Tools & AI");
+  assert.equal(inferCategory("custom-lsp"), "Connectors & LSP");
 });

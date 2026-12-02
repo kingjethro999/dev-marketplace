@@ -22,6 +22,80 @@ const {
 
 const DEFAULT_ROOT = path.resolve(__dirname, "..");
 
+const SKILL_CATEGORIES = {
+  // Video & Motion
+  "60fps-animation": "Video & Motion",
+  "accessible-animation": "Video & Motion",
+  "after-effects": "Video & Motion",
+  "animation-principles": "Video & Motion",
+  "ascii-animation": "Video & Motion",
+  audiogram: "Video & Motion",
+  "beat-sync-editing": "Video & Motion",
+  "caption-animation": "Video & Motion",
+  "color-motion": "Video & Motion",
+  "countdown-video": "Video & Motion",
+  "gsap-web": "Video & Motion",
+  "kinetic-typography": "Video & Motion",
+  "lemo-opuscar": "Video & Motion",
+  "logo-animation": "Video & Motion",
+  "lottie-animation": "Video & Motion",
+  "lower-thirds": "Video & Motion",
+  "motion-art-direction": "Video & Motion",
+  "motion-background": "Video & Motion",
+  "page-transition-animation": "Video & Motion",
+  "remotion-video": "Video & Motion",
+  "short-form-video": "Video & Motion",
+  "shot-composition": "Video & Motion",
+  "svg-animation": "Video & Motion",
+  "youtube-intro-outro": "Video & Motion",
+
+  // Design & UI
+  "frontend-design": "Design & UI",
+  glassmorphism: "Design & UI",
+  "micro-interaction": "Design & UI",
+
+  // Code Review & Quality
+  botid: "Code Review & Quality",
+  "client-side-security": "Code Review & Quality",
+  "vercel-firewall": "Code Review & Quality",
+  verification: "Code Review & Quality",
+
+  // Engineering & Workflow
+  "access-protected-vercel-deployment": "Engineering & Workflow",
+  bootstrap: "Engineering & Workflow",
+  "cdn-caching": "Engineering & Workflow",
+  "custom-metrics": "Engineering & Workflow",
+  "deployments-cicd": "Engineering & Workflow",
+  domains: "Engineering & Workflow",
+  "env-vars": "Engineering & Workflow",
+  microfrontends: "Engineering & Workflow",
+  "offload-to-sandbox": "Engineering & Workflow",
+  "routing-middleware": "Engineering & Workflow",
+  "vercel-cli": "Engineering & Workflow",
+  "vercel-schedules": "Engineering & Workflow",
+  "vercel-tracing": "Engineering & Workflow",
+
+  // Connectors & LSP
+  marketplace: "Connectors & LSP",
+  "vercel-connect": "Connectors & LSP",
+};
+
+function inferCategory(name) {
+  if (SKILL_CATEGORIES[name]) {
+    return SKILL_CATEGORIES[name];
+  }
+  const lower = String(name || "").toLowerCase();
+  if (
+    lower.endsWith("-lsp") ||
+    lower.includes("mcp") ||
+    lower.includes("tunnel") ||
+    lower.includes("connector")
+  ) {
+    return "Connectors & LSP";
+  }
+  return "Developer Tools & AI";
+}
+
 function loadExistingRegistryMap(registryPath) {
   const map = new Map();
   if (!registryPath || !fs.existsSync(registryPath)) return map;
@@ -73,8 +147,7 @@ function buildRegistry(options = {}) {
     const title = fm?.title || existing.title || titleFromSlug(name);
     const description =
       fm?.description || existing.description || "AI agent skill";
-    const category =
-      fm?.category || existing.category || "Developer Tools & AI";
+    const category = fm?.category || existing.category || inferCategory(name);
 
     let tags;
     if (Array.isArray(fm?.tags) && fm.tags.length > 0) {
@@ -147,8 +220,7 @@ function buildClaudeMarketplace(entries) {
   return {
     $schema: "https://anthropic.com/claude-code/marketplace.schema.json",
     name: "dev-marketplace",
-    description:
-      "Curated marketplace of 133+ AI agent skills, security auditors, architecture blueprints, and automated engineering workflows for Claude Code and AI coding assistants.",
+    description: `Curated marketplace of ${entries.length}+ AI agent skills, security auditors, architecture blueprints, and automated engineering workflows for Claude Code and AI coding assistants.`,
     owner: {
       name: "kingjethro999",
     },
@@ -242,4 +314,6 @@ module.exports = {
   serializeRegistry,
   buildClaudeMarketplace,
   serializeClaudeMarketplace,
+  SKILL_CATEGORIES,
+  inferCategory,
 };

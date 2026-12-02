@@ -1,5 +1,68 @@
 [
   {
+    "name": "60fps-animation",
+    "title": "60fps Animation",
+    "description": "This skill should be used when the user asks to \"fix janky CSS animation\", \"make animation 60fps\", \"stop layout thrashing\", \"animate width/height/top/left smoothly\", \"convert animation to transform\", \"animate box-shadow performantly\", \"animate height auto\", \"FLIP animation\", or \"why is my scroll/hover animation choppy\".",
+    "category": "Video & Motion",
+    "path": "skills/60fps-animation",
+    "tags": ["60fps-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "a40e98eed89b9adfd695d8fb30f56bdf93f6bdc73ce12fee7aa18b69a94339cb",
+    "version": "0.1.0"
+  },
+  {
+    "name": "access-protected-vercel-deployment",
+    "title": "Access Protected Vercel Deployment",
+    "description": "Access and test Vercel deployments protected by Vercel Authentication, SSO, or Deployment Protection. Use when curl, agent-browser, Playwright, or another automated request reaches a Vercel login or protection page; when a protected preview or production URL returns 401 or 403; when TRUSTED_SOURCES_ENVIRONMENT_MISMATCH appears; or when choosing between `vercel curl` and the `x-vercel-trusted-oidc-idp-token` header.",
+    "category": "Engineering & Workflow",
+    "path": "skills/access-protected-vercel-deployment",
+    "tags": ["access-protected-vercel-deployment", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "d88886cb40b06777ced35c02ff7151edb0751292713ba135bd8c0f240f40eae3"
+  },
+  {
+    "name": "accessible-animation",
+    "title": "Accessible Animation",
+    "description": "This skill should be used when the user asks to \"respect prefers-reduced-motion\", \"honor reduced motion\", \"make my animations accessible\", \"fix vestibular / motion-sickness issues\", \"add a useReducedMotion hook\", \"gate GSAP / Framer Motion / Lenis for reduced motion\", or \"meet WCAG 2.3.3 / C39\". Provides tiered (not all-or-nothing) reduced-motion patterns in CSS and JS.",
+    "category": "Video & Motion",
+    "path": "skills/accessible-animation",
+    "tags": ["accessible-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "930fedc746086cca70edbef3edd305fd8d4e0893bf8b75d57bb8501e404f81b3",
+    "version": "0.1.0"
+  },
+  {
+    "name": "after-effects",
+    "title": "After Effects",
+    "description": "This skill should be used when the user asks anything about Adobe After Effects — to \"write an After Effects expression\", \"make a wiggle / loopOut / inertial bounce\", \"rig a control with a slider / null\", \"build a MOGRT / Essential Graphics template\", \"export AE to Lottie or Media Encoder\"; OR to \"export from After Effects\", \"export with transparency / an alpha channel\", \"fix a black background on export\", \"choose ProRes vs H.264\", \"which codec / what bitrate for 1080p / 4K\", \"stop H.264 disappearing from the Render Queue\"; OR when \"After Effects is slow / laggy / crashing / froze\", \"RAM preview won't play in real time\", \"AE is using all my memory / render takes forever\", \"how do I speed up After Effects\"; OR to \"organize my After Effects project\", \"relink missing footage\", \"fix broken links after moving files\", \"set a folder structure / naming conventions\", \"batch rename layers\", or \"write an ExtendScript / .jsx script\". Covers expressions & rigging, export recipes, performance triage, and project hygiene.",
+    "category": "Video & Motion",
+    "path": "skills/after-effects",
+    "tags": ["after-effects", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references", "scripts"],
+    "hash": "6f1a76faba6232f1b313fbd4e80091805a47f5bf125b73ebae5e40ab908ebe3e",
+    "version": "0.1.0"
+  },
+  {
+    "name": "ai-gateway",
+    "title": "Ai Gateway",
+    "description": "Vercel AI Gateway guidance for setup, model discovery, authentication, routing, fallbacks, virtual models, evaluation models, BYOK, budgets, spend reporting, observability, compatible APIs, and coding-agent configuration. Use when adding AI Gateway to an app, migrating provider calls, choosing models or providers, centralizing model configuration, evaluating application state, debugging gateway requests, or running `vercel ai-gateway` commands.",
+    "category": "Developer Tools & AI",
+    "path": "skills/ai-gateway",
+    "tags": ["ai-gateway", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "references"],
+    "hash": "905a1a54d54ad1380a83b84ea6bc4f7c6b9912d227c02973bfc99a11fe4f0eb3"
+  },
+  {
+    "name": "ai-sdk",
+    "title": "Ai Sdk",
+    "description": "Vercel AI SDK expert guidance. Use when building AI-powered features — chat interfaces, text generation, structured output, tool calling, agents, MCP integration, streaming, embeddings, reranking, image generation, or working with any LLM provider.",
+    "category": "Developer Tools & AI",
+    "path": "skills/ai-sdk",
+    "tags": ["ai-sdk", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "overlay.yaml", "upstream"],
+    "hash": "4dafe10cba5b36183ba73d32a6d354c0513d7a6dce52f183292e5e332bc7402d"
+  },
+  {
     "name": "animate",
     "title": "Animate",
     "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate something, add motion, make a component feel alive, or build a transition. For critiquing existing motion use review-animations; for auditing a whole codebase use improve-animations.",
@@ -28,6 +91,17 @@
     "tags": ["animation-performance", "video-motion"],
     "files": ["SKILL.md"],
     "hash": "59fba209af5da352eda40d7718e06aa4c94699dd155c3064974eac56856979b0"
+  },
+  {
+    "name": "animation-principles",
+    "title": "Animation Principles",
+    "description": "This skill should be used when the user asks to \"make this animation feel natural\", \"fix motion that feels stiff/floaty/cheap\", \"my animation looks robotic\", \"choose an easing curve\", \"how do I use the Graph Editor\", \"add overshoot or bounce\", \"Easy Ease isn't enough\", \"make snappy motion\", \"pick a duration for this transition\", \"stagger a list animation\", \"sync animation to a beat\", or \"review motion for good timing\". It is the tech-agnostic foundation for deciding how something should move.",
+    "category": "Video & Motion",
+    "path": "skills/animation-principles",
+    "tags": ["animation-principles", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "64b4834faa645a20d8cb045817dbe703c48bc8f2dfb9ccc3dca915a58ec6174e",
+    "version": "0.1.0"
   },
   {
     "name": "animation-vocabulary",
@@ -78,6 +152,17 @@
     "hash": "6bf14df3a549355ab48a8c917caf19d82953b4890ac41ee85511ef0d958f68ab"
   },
   {
+    "name": "ascii-animation",
+    "title": "Ascii Animation",
+    "description": "This skill should be used when the user asks to \"make an ASCII animation\", \"build a terminal/CLI intro or loader\", \"convert an image or video to ASCII art\", \"add an ASCII shader/post-effect to a canvas or Three.js scene\", \"create retro/hacker text-character motion\", or \"animate text characters with a brightness ramp\". Covers generative ASCII fields, image/video/3D-to-ASCII, and animated character art for both web and terminal.",
+    "category": "Video & Motion",
+    "path": "skills/ascii-animation",
+    "tags": ["ascii-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references", "scripts"],
+    "hash": "41bdbff00c9bc4f01e18de195d425d49f44b226bff2b5b8d1cbe05628d5caee4",
+    "version": "0.1.0"
+  },
+  {
     "name": "ask-emil",
     "title": "Ask Emil",
     "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
@@ -123,6 +208,38 @@
     "hash": "289b8a31f9ebcf93abb70f8c7e59f154a0afc9051c5e3654e7131eeee504ec16"
   },
   {
+    "name": "audiogram",
+    "title": "Audiogram",
+    "description": "This skill should be used when the user asks to \"make an audiogram\", \"turn a podcast into a video\", \"create a waveform video\", \"make a podcast clip video\", \"convert audio to video\", \"animate a waveform/audio bars\", \"add a moving waveform to my voiceover\", or \"make a square/vertical clip for a podcast quote\". Covers amplitude-driven waveforms, frequency bars, synced captions, cover-art layout, a progress bar, and 1:1 / 9:16 social framing.",
+    "category": "Video & Motion",
+    "path": "skills/audiogram",
+    "tags": ["audiogram", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "50c851d153e2c5e64450a735d8a234274aa91ffaf9aed35118203f79b9da8624",
+    "version": "0.1.0"
+  },
+  {
+    "name": "auth",
+    "title": "Auth",
+    "description": "Authentication integration guidance — Clerk (native Vercel Marketplace), Better Auth, Descope, and Auth0 setup for Next.js applications, plus Sign in with Vercel, Vercel Passport, and Vercel KMS. Covers server config, route handlers, proxy.ts auth patterns, sign-in/sign-up flows, and Marketplace provisioning. Use when implementing user authentication, sessions, protected routes, or protecting deployments.",
+    "category": "Developer Tools & AI",
+    "path": "skills/auth",
+    "tags": ["auth", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "0437c63920e87e13de080cf552620dcabf694c76f1da58dc0d4d698fca80a74d"
+  },
+  {
+    "name": "beat-sync-editing",
+    "title": "Beat Sync Editing",
+    "description": "This skill should be used when the user asks to \"cut to the beat\", \"fix the pacing\", \"edit this sequence\", \"sync cuts to music/BPM\", \"add a match cut / J-cut / L-cut\", \"build a speed ramp\", or \"plan a shot sequence / edit timeline\". Covers editing rhythm, transitions, retiming, and translating an edit plan to an NLE or a code timeline (Remotion/AE frames).",
+    "category": "Video & Motion",
+    "path": "skills/beat-sync-editing",
+    "tags": ["beat-sync-editing", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "d12270a0cffea25d3e2351666b221070a3244dfb02e4e7da97db025e15ef932e",
+    "version": "0.1.0"
+  },
+  {
     "name": "blender-skill",
     "title": "Blender Skill",
     "description": "Inspect, convert, optimize, render, bake and validate 3D assets with local, headless Blender: glb/gltf, fbx, obj, stl, usd/usdz, ply, abc, .blend. Cut triangle count, cap texture resolution, bake AO/normal/roughness/diffuse/combined maps, render a thumbnail/turntable/4-view sheet, check a file against three.js/Unity/Unreal/Godot/iOS-AR/Android-AR/WebXR/3D-print/Sketchfab budgets, assemble a multi-asset scene. Use this skill whenever the user mentions a 3D model or asset file (glb, gltf, fbx, obj, stl, usd, usdz, ply, blend), a mesh, polycount/triangle count, UV, texture baking, decimation, a turntable render, an AR/game-engine import, or asks to check/optimize/convert/render something \"for Unity\", \"for Unreal\", \"for the web\", \"for AR\" -- even when they do not say \"Blender\". Headless only (`blender -b`); this is not a replacement for interactive modeling or the official Blender MCP add-on, and complements rather than competes with it. Requires Blender 4.2+ on the machine; no API keys, no cloud, no pip dependencies.",
@@ -158,6 +275,26 @@
     ],
     "hash": "7262e845aac6a567a9fbfecdc465f3b7c2fda83eb1777c238244cf2021027d83",
     "version": "0.31.0"
+  },
+  {
+    "name": "bootstrap",
+    "title": "Bootstrap",
+    "description": "Project bootstrapping orchestrator for repos that depend on Vercel-linked resources (databases, auth, and managed integrations). Use when setting up or repairing a repository so linking, environment provisioning, env pulls, and first-run db/dev commands happen in the correct safe order.",
+    "category": "Engineering & Workflow",
+    "path": "skills/bootstrap",
+    "tags": ["bootstrap", "engineering-workflow"],
+    "files": ["SKILL.md"],
+    "hash": "1ab2c0be7c95ef0028bf82e5a34ddd346072161875fc3908fc3ffc6e1ae1714f"
+  },
+  {
+    "name": "botid",
+    "title": "Botid",
+    "description": "Protect specific routes and server actions from bots in code with Vercel BotID (`botid` npm package). Use when installing BotID, calling `initBotId()` or `checkBotId()`, mounting `<BotIdClient />`, gating signup, login, checkout or AI inference endpoints, allowing verified bots such as ChatGPT agents through, enabling Deep Analysis, or debugging a route that always reports a bot. For site-wide bot rules (Bot Protection, AI Bots, custom rules on bot name or category), use the `vercel-firewall` skill.",
+    "category": "Code Review & Quality",
+    "path": "skills/botid",
+    "tags": ["botid", "code-review-quality"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "fb643104751f1bbeef171e2be113479fda717717a77f6bffaa89ec4762789311"
   },
   {
     "name": "brainstorming",
@@ -202,6 +339,27 @@
     "hash": "8162b00be6f7fcd42d9ff21bbaabe999ad0edcbb794cab7f732d6f3ffe65b100"
   },
   {
+    "name": "build-agents",
+    "title": "Build Agents",
+    "description": "Default guidance for building AI agents. Use for generic requests to build, create, scaffold, design, architect, or implement an AI agent, agent app, tool-calling agent, durable agent, multi-agent system, or scheduled agent.",
+    "category": "Developer Tools & AI",
+    "path": "skills/build-agents",
+    "tags": ["build-agents", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "7efc7e4201c46e42af85746dcfd138527a2e8fed53c6adfe3f12d42178f73a53"
+  },
+  {
+    "name": "caption-animation",
+    "title": "Caption Animation",
+    "description": "This skill should be used when the user asks to \"add animated captions\", \"make TikTok captions\", \"karaoke captions\", \"word-by-word subtitles\", \"auto subtitles\", \"highlight the active word\", \"burn in captions to a video\", \"sync captions to a voiceover/narration\", or \"turn an SRT/transcript into animated text\". Covers word-level timing from Whisper, per-word pop/scale-in, active-word highlight, 9:16 safe-area placement, readable type, and burn-in vs sidecar SRT/VTT.",
+    "category": "Video & Motion",
+    "path": "skills/caption-animation",
+    "tags": ["caption-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "56c3fe97f69d570002c2310788cf0153e482237eb254718d1c928db23d89bf15",
+    "version": "0.1.0"
+  },
+  {
     "name": "caveman",
     "title": "Caveman",
     "description": "Terse caveman voice: answer first, fluff gone, every technical fact kept. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\", \"less tokens\". Stays on until \"stop caveman\" or \"normal mode\".",
@@ -210,6 +368,26 @@
     "tags": ["caveman", "developer-tools-ai"],
     "files": ["README.md", "SKILL.md"],
     "hash": "d84fc0baf017f30c51e3a00efadc7aad25b0b4ac6954a7f17927909dd00b507b"
+  },
+  {
+    "name": "cdn-caching",
+    "title": "Cdn Caching",
+    "description": "Debug Vercel CDN caching — cache hit rate, stale content, revalidation behavior, ISR + PPR, per-request cache reasons (cacheReason) and PPR state (ppr_state), and costs.",
+    "category": "Engineering & Workflow",
+    "path": "skills/cdn-caching",
+    "tags": ["cdn-caching", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "e1b949151acfff171a3d67e036417dad4c707fcc757a54cc3a0b5d620b4febdf"
+  },
+  {
+    "name": "chat-sdk",
+    "title": "Chat Sdk",
+    "description": "Vercel Chat SDK expert guidance. Use when building multi-platform chat bots — Slack, Telegram, Microsoft Teams, Discord, Google Chat, GitHub, Linear — with a single codebase. Covers the Chat class, adapters, threads, messages, cards, modals, streaming, state management, and webhook setup.",
+    "category": "Developer Tools & AI",
+    "path": "skills/chat-sdk",
+    "tags": ["chat-sdk", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "overlay.yaml", "upstream"],
+    "hash": "36bda339885f9aedb78587f368a28aa029b805903b1a747d970cbdac2ae04944"
   },
   {
     "name": "choreograph",
@@ -294,6 +472,16 @@
     "hash": "dd7cdf3ab0fc9d72b17c3001a5a118a1e81e824c084fa4d4332a973f723c4a9d"
   },
   {
+    "name": "client-side-security",
+    "title": "Client Side Security",
+    "description": "Protect what runs in your users' browsers on Vercel with a Content-Security-Policy header and Page Integrity script monitoring. Use when adding or debugging a CSP, choosing where to set it (Next.js proxy.ts or next.config.js, vercel.json, Project Routes), allowing Vercel Toolbar under CSP, monitoring third-party scripts or tag managers, or meeting PCI DSS script requirements. For WAF rules and rate limits use `vercel-firewall`; for bots use `botid`.",
+    "category": "Code Review & Quality",
+    "path": "skills/client-side-security",
+    "tags": ["client-side-security", "code-review-quality"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "70b25b75e5ce2c6f0450cfe7ca521ab245b6e666de1fde74a8664b3a375a9466"
+  },
+  {
     "name": "code-modernization",
     "title": "Code Modernization",
     "description": "Point Claude at a legacy codebase and get four things: an understanding of what it is and what it does, a plan you approve, the modernized code, and **proof that the new code behaves like the old**. It works with any language and any kind of move: a newer version of the same technology, a rewrite in another one, or a rebuild on a new architecture.",
@@ -343,6 +531,17 @@
     "hash": "6575d40068512e9153d90b480d048b4e2c88d5a7b224869f8bd8099defc6f415"
   },
   {
+    "name": "color-motion",
+    "title": "Color Motion",
+    "description": "This skill should be used when the user asks to \"build a color palette for a motion piece\", \"make a gradient background\", \"animate a color transition\", \"interpolate colors smoothly\", \"fix muddy/gray gradients\", \"convert colors to OKLCH\", \"color-grade a video for mood\", \"fix washed-out After Effects renders\", \"gamma shift\", \"Rec.709 vs sRGB\", \"colors shifted after rendering\", or \"match preview to final video\". Covers palette construction, gradients, perceptual interpolation (OKLCH/Lab), grading order, and video/render color management.",
+    "category": "Video & Motion",
+    "path": "skills/color-motion",
+    "tags": ["color-motion", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "c7f390acb0d4aba7cbdfa9d510272fd4d4184affe6b000e6b733ffd7b9c8144b",
+    "version": "0.1.0"
+  },
+  {
     "name": "commit-commands",
     "title": "Commit Commands",
     "description": "Streamline your git workflow with simple commands for committing, pushing, and creating pull requests.",
@@ -382,6 +581,27 @@
     "hash": "b2d3dbe9e43cce42b30f7450607625135c383afa66e85a5cc12b62b0b3e79c03"
   },
   {
+    "name": "countdown-video",
+    "title": "Countdown Video",
+    "description": "This skill should be used when the user asks to \"make a countdown timer video\", \"create a countdown animation\", \"build a stream starting soon countdown\", \"do an event/launch/sale countdown\", \"animate a mm:ss or dd:hh:mm:ss timer\", \"add digit roll/flip transitions to a counter\", or \"loop a countdown background\". Covers frame-accurate (drift-free) timers, digit flip/roll motion, time formatting, and a configurable duration prop.",
+    "category": "Video & Motion",
+    "path": "skills/countdown-video",
+    "tags": ["countdown-video", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "f8024eaa25c75e8da48e9d8d58d10d404e8df70caaa8c4990e71973a8ea67b94",
+    "version": "0.1.0"
+  },
+  {
+    "name": "create-a-backend",
+    "title": "Create A Backend",
+    "description": "Backend architecture guidance. Use when planning, building, or migrating an API or backend; choosing between Functions, Services, containers, Daemons, Workflow, Queues, and Marketplace databases; or selecting a supported backend framework or runtime.",
+    "category": "Developer Tools & AI",
+    "path": "skills/create-a-backend",
+    "tags": ["create-a-backend", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "agents"],
+    "hash": "8149ae6e0b430cb5cd628e62c752870d04f6b8573f59a092c610fbb0981a39d6"
+  },
+  {
     "name": "csharp-lsp",
     "title": "Csharp Lsp",
     "description": "C# language server for Claude Code, providing code intelligence and diagnostics.",
@@ -390,6 +610,16 @@
     "tags": ["code-intelligence", "connectors-lsp", "csharp-lsp", "lsp"],
     "files": [".claude-plugin", "LICENSE", "README.md", "SKILL.md"],
     "hash": "a175400502cf989a3039783bf31fa5b9c8f1c17558e7c2ccf20eeeb2b19dec49"
+  },
+  {
+    "name": "custom-metrics",
+    "title": "Custom Metrics",
+    "description": "Emit and query Vercel Custom Metrics. Use proactively whenever you write or change server code that runs as a Vercel Function (route handlers, API routes, server actions, webhooks, scheduled jobs, queue consumers, AI or external API calls) to record outcomes and latency with metric() from @vercel/functions, even when the user did not ask for metrics. Also use when choosing metric names and attributes or querying emitted values with vc metrics.",
+    "category": "Engineering & Workflow",
+    "path": "skills/custom-metrics",
+    "tags": ["custom-metrics", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "e86b304c13a6af5d88860330fa5224ac2d8fd63122c12305cb42cefed03ead0e"
   },
   {
     "name": "cyber-sec",
@@ -408,6 +638,26 @@
     ],
     "files": ["SKILL.md", "config", "scripts", "templates", "tests"],
     "hash": "23889501a92877e7b7a39bb3664168da02864cb868a0c2ad0a55bd3107bb963e"
+  },
+  {
+    "name": "daemons",
+    "title": "Daemons",
+    "description": "Vercel Daemons guidance — long-running background workers built from a Dockerfile and declared under the `daemons` key in vercel.json. Use when running queue consumers, Celery/Sidekiq/BullMQ workers, workflow workers, or job runners next to an app on Vercel; configuring daemon instances per region, memory, or command; handling SIGTERM; or choosing between Daemons, Functions, Queues, and Workflows.",
+    "category": "Developer Tools & AI",
+    "path": "skills/daemons",
+    "tags": ["daemons", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "4df723160f1b7c09551d5428cc2b61dec519cfc3a13a428eb3e6e7186f6bded0"
+  },
+  {
+    "name": "deployments-cicd",
+    "title": "Deployments Cicd",
+    "description": "Vercel deployment and CI/CD expert guidance. Use when deploying, promoting, rolling back, inspecting deployments, building with --prebuilt, or configuring CI workflow files for Vercel.",
+    "category": "Engineering & Workflow",
+    "path": "skills/deployments-cicd",
+    "tags": ["deployments-cicd", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md", "references"],
+    "hash": "5a9054c1ad3cd74644f7a182e90530afefc291812d7d2e1adad581c129634529"
   },
   {
     "name": "design-mobile-apps",
@@ -457,6 +707,16 @@
     "hash": "f22e759cc218c832489663d1d8be0f2f7349424200cb069bbc2896b61b75fde6"
   },
   {
+    "name": "domains",
+    "title": "Domains",
+    "description": "Search, register, connect, transfer, and renew domain names on Vercel using the CLI or Domains Registrar API. Use for domain availability and pricing, custom domains, DNS records, nameservers, ownership verification, and domain orders.",
+    "category": "Engineering & Workflow",
+    "path": "skills/domains",
+    "tags": ["domains", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "9bbb27a887b1e99f6c831291398aee033aedab0cf1c0f7937caf008be0566ec3"
+  },
+  {
     "name": "dubbing",
     "title": "Dubbing",
     "description": "Speak text with a local TTS engine and put the speech into a video, timed to the picture. NARRATE turns a script or timed cues into one narration WAV. DUB replaces a programme's dialogue with already-translated lines, each fitted to its source segment and laid over the programme's own sound, ducked. AUDIO_DESCRIPTION speaks descriptions of the picture only inside the programme's gaps (the caller's, or its quiet stretches). Engines are optional and local, never downloaded: Chatterbox (default, Perth-watermarked), VOICEVOX (credit per character), Style-Bert-VITS2 (AGPL, its own server), Kokoro and Qwen3-TTS (experimental, cloned voices only). A real person's voice is used only with that person's verified consent record. Use it when the user wants narration, a dub or audio description for a video. It does not translate, transcribe, find speakers, write subtitles, mix music or master the programme.",
@@ -488,6 +748,26 @@
     "tags": ["design-ui", "emil-design-eng"],
     "files": ["SKILL.md"],
     "hash": "96f91ddf32b47870536e2a096fb2e1aee83d7d8ccfc232b2b39dd04f21e48b7b"
+  },
+  {
+    "name": "env-vars",
+    "title": "Env Vars",
+    "description": "Vercel environment variable expert guidance. Use when working with .env files, vercel env commands, Secret or Config variable types, OIDC tokens, or managing environment-specific configuration.",
+    "category": "Engineering & Workflow",
+    "path": "skills/env-vars",
+    "tags": ["env-vars", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "c75038c9a10f0f1e220129fcf577739e4dfaf66eec9a17ab5b1209e49dacf765"
+  },
+  {
+    "name": "eve",
+    "title": "Eve",
+    "description": "eve framework guidance for durable AI agents and agent-powered applications. Use when creating, editing, or debugging an eve project, when the user explicitly asks for eve, or when the build-agents skill has selected eve as the default framework. Covers eve's filesystem-first runtime, durable sessions, tools, skills, connections, channels, sandboxes, subagents, schedules, evals, frontend clients, and Agent Runs observability. Do not use for incidental agent mentions, generic agent-building prompts, or established non-eve stacks unless the user asks for comparison or migration.",
+    "category": "Developer Tools & AI",
+    "path": "skills/eve",
+    "tags": ["eve", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "overlay.yaml", "upstream"],
+    "hash": "a4bf4a134ed70ce38f48407f2d0dabf80c8c0b060c1996da0274ce39beb3c848"
   },
   {
     "name": "executing-plans",
@@ -607,6 +887,32 @@
     "hash": "408241cfb7f84bf880fe570add9bc66c5cae5d850243725e94e34654e5eee97b"
   },
   {
+    "name": "flags-sdk",
+    "title": "Flags Sdk",
+    "description": "Implement feature flags in Next.js or SvelteKit code with the Flags SDK (`flags` npm package). Use when installing or configuring the SDK, declaring flags with `flag()`, reading a connected same-team project's flags through Project Connections (`createVercelAdapter({ projectId })`), wiring a provider adapter (`@flags-sdk/vercel`, Statsig, LaunchDarkly, PostHog, GrowthBook, Global Config, OpenFeature, and others), using `identify`, `dedupe`, or `evaluate`, keeping pages static with precompute, setting up Flags Explorer, or encrypting flag values. For planning a flag, Vercel Flags rollouts and experiments, the `vercel flags` CLI, or other frameworks, use the `vercel-flags` skill.",
+    "category": "Developer Tools & AI",
+    "path": "skills/flags-sdk",
+    "tags": ["flags-sdk", "developer-tools-ai"],
+    "files": [
+      ".vercel.approvers",
+      "SKILL.md",
+      "overlay.yaml",
+      "references",
+      "upstream"
+    ],
+    "hash": "6c1263b5511780003f135e1fa93126d828488452ab0a5305578792a231a54b24"
+  },
+  {
+    "name": "frontend-design",
+    "title": "Frontend Design",
+    "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+    "category": "Design & UI",
+    "path": "skills/frontend-design",
+    "tags": ["frontend-design", "design-ui"],
+    "files": ["LICENSE.txt", "SKILL.md"],
+    "hash": "c020e1fcf144fe9e28840c60074f0830b99a1a44c3d3edc3fabc35bb8455a73e"
+  },
+  {
     "name": "gestures",
     "title": "Gestures",
     "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm — or when a gesture feels laggy, disconnected from the finger, jumps on release, or can't be caught mid-animation. Triggers on — gesture, drag, swipe, fling, sheet, snap points, Vaul, Motion drag props, rubber-band, pull to refresh, hold to delete, touch-action, \"doesn't follow my finger\", \"jumps when I let go\", \"can't grab it mid-animation\".",
@@ -617,6 +923,17 @@
     "hash": "170b23fd73be284d37a2ce8f875bd17d3af5b28f61d0c0fbb41b1ee31d2b764f"
   },
   {
+    "name": "glassmorphism",
+    "title": "Glassmorphism",
+    "description": "This skill should be used when the user asks to \"add a glassmorphism effect\", \"frosted glass UI\", \"Apple liquid glass style\", \"frosted blur card\", \"translucent glass panel animation\", \"make a frosted nav bar\", \"build a glass modal/dialog\", \"animate a glass card on hover\", or \"add a refracting liquid-glass hero\". Covers frosted translucent panels with backdrop-filter blur, edge/specular highlights, SVG liquid-glass refraction, motion on hover/scroll/enter, and accessible reduced-transparency fallbacks.",
+    "category": "Design & UI",
+    "path": "skills/glassmorphism",
+    "tags": ["glassmorphism", "design-ui"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "f22016dfa2dfa4a731a1c391004923279dc4537370f31ae99401e034fed2fcb7",
+    "version": "0.1.0"
+  },
+  {
     "name": "gopls-lsp",
     "title": "Gopls Lsp",
     "description": "Go language server for Claude Code, providing code intelligence, refactoring, and analysis.",
@@ -625,6 +942,27 @@
     "tags": ["code-intelligence", "connectors-lsp", "gopls-lsp", "lsp"],
     "files": [".claude-plugin", "LICENSE", "README.md", "SKILL.md"],
     "hash": "d21a27306ba686d1491899db8952ef3e903215bac5dbe980041c50a7fc3b7cee"
+  },
+  {
+    "name": "gsap-web",
+    "title": "Gsap Web",
+    "description": "This skill should be used when the user asks to \"build a scroll animation\", \"add ScrollTrigger\", \"pin a section while scrolling\", \"scrub an animation to scroll\", \"create a hero timeline\", \"do a horizontal scroll section\", \"split text and animate words\", \"animate a layout change with GSAP Flip\", \"sync ScrollTrigger with Lenis\", \"Lenis smooth scroll jittery\", \"ScrollTrigger markers drift\", \"ScrollTrigger pins break with Lenis/Locomotive\", or \"set up smooth scroll with GSAP pinning\". Covers GSAP timelines, ScrollTrigger, SplitText, Flip, and Lenis/Locomotive smooth-scroll sync for code-driven web motion.",
+    "category": "Video & Motion",
+    "path": "skills/gsap-web",
+    "tags": ["gsap-web", "video-motion"],
+    "files": ["README.md", "SKILL.md", "examples", "references"],
+    "hash": "e65a1478f28943d88c266ff7842f048f31c9a89f8036f48865ee2bb5f1f3e140",
+    "version": "0.1.0"
+  },
+  {
+    "name": "hf-cli",
+    "title": "Hf Cli",
+    "description": "Hugging Face Hub CLI (`hf`) for downloading, uploading, and managing models, datasets, spaces, buckets, repos, papers, jobs, and more on the Hugging Face Hub. Use when: handling authentication; managing local cache; managing Hugging Face Buckets; running or scheduling jobs on Hugging Face infrastructure; managing Hugging Face repos; discussions and pull requests; browsing models, datasets and spaces; reading, searching, or browsing academic papers; managing collections; querying datasets; configuring spaces; setting up webhooks; or deploying and managing HF Inference Endpoints. Make sure to use this skill whenever the user mentions 'hf', 'huggingface', 'Hugging Face', 'huggingface-cli', or 'hugging face cli', or wants to do anything related to the Hugging Face ecosystem and to AI and ML in general. Also use for cloud storage needs like training checkpoints, data pipelines, or agent traces. Use even if the user doesn't explicitly ask for a CLI command. Replaces the deprecated `huggingface-cli`.",
+    "category": "Developer Tools & AI",
+    "path": "skills/hf-cli",
+    "tags": ["hf-cli", "developer-tools-ai"],
+    "files": [".hf-skill-manifest.json", "SKILL.md"],
+    "hash": "e8ddbbad9010c14c2cbec8ad1bbc5a19b83bf14d8a9e2c454636ae393c0c874c"
   },
   {
     "name": "hookify",
@@ -659,6 +997,28 @@
     "tags": ["developer-tools-ai", "html-demo"],
     "files": ["SKILL.md", "agents", "demo", "references", "scripts"],
     "hash": "fb2eed161c234aace571670a22ee9f11316d57a113fc5f7dc76f007b30a106d5"
+  },
+  {
+    "name": "humanizer",
+    "title": "Humanizer",
+    "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says.\nUse when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line\nclosers, staged openers, forced triads, dashes everywhere, inflated claims, sales\nlanguage, stock AI words, bold labels, or filler.",
+    "category": "Developer Tools & AI",
+    "path": "skills/humanizer",
+    "tags": ["humanizer", "developer-tools-ai"],
+    "files": [
+      ".claude-plugin",
+      ".cursor-plugin",
+      ".github",
+      "AGENTS.md",
+      "CHANGELOG.md",
+      "LICENSE",
+      "README.md",
+      "SKILL.md",
+      "agents",
+      "package.json",
+      "scripts"
+    ],
+    "hash": "dd45d24f140b540fee6a0e9253c35322bbb8264e07d53e16880c2feeeb42cda2"
   },
   {
     "name": "hyperframes",
@@ -809,6 +1169,16 @@
     "hash": "c4d4ec270a113516bc51adea44db82142d28d260390f2c2860543c3b58326ab8"
   },
   {
+    "name": "is-agentic",
+    "title": "Is Agentic",
+    "description": "Score how ready a website, domain, or public MCP endpoint is for AI agents using Is Agentic, and read or act on the resulting report. Use when asked to check a site's agent readiness, get its Is Agentic score, fetch a scored report as JSON, or fix the issues that lower a site's score.",
+    "category": "Developer Tools & AI",
+    "path": "skills/is-agentic",
+    "tags": ["is-agentic", "developer-tools-ai"],
+    "files": ["SKILL.md", "overlay.yaml", "upstream"],
+    "hash": "c42f3a6fc74d16bdbd343844d0b8e1cd3ebdde52436d73196c989d5375e7db80"
+  },
+  {
     "name": "isometric-animation",
     "title": "Isometric Animation",
     "description": "This skill should be used when the user asks to \"make an isometric animation\", \"build a 2.5D isometric scene\", \"create an isometric infographic\", \"animate an exploded diagram\", \"do an isometric city/stack build\", \"show stacked layers in iso\", \"extrude blocks with depth\", or \"add a gentle camera drift to an iso scene\". Covers CSS 3D transforms, SVG iso planes, and Three.js OrthographicCamera for true 3D iso — no build step.",
@@ -828,6 +1198,27 @@
     "tags": ["code-intelligence", "connectors-lsp", "jdtls-lsp", "lsp"],
     "files": [".claude-plugin", "LICENSE", "README.md", "SKILL.md"],
     "hash": "f26de5f2eb4fe645c6df6ce5a07d6a66a982760c9632d658201d6e596f78d056"
+  },
+  {
+    "name": "kinetic-typography",
+    "title": "Kinetic Typography",
+    "description": "This skill should be used when the user asks to \"animate a headline\", \"make a kinetic typography video\", \"do a split-text reveal\", \"stagger text by character/word/line\", \"make a lyric or caption video\", \"animate a variable font weight\", \"put text on a path\", or \"create an animated title card\". Covers reveal techniques in CSS, GSAP SplitText, Framer Motion, and Remotion.",
+    "category": "Video & Motion",
+    "path": "skills/kinetic-typography",
+    "tags": ["kinetic-typography", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "f5efb6971470fae2090f8e6d8fdace931f307db50e4cdc57a8977758fd3a77d5",
+    "version": "0.1.0"
+  },
+  {
+    "name": "knowledge-update",
+    "title": "Knowledge Update",
+    "description": "Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start.",
+    "category": "Developer Tools & AI",
+    "path": "skills/knowledge-update",
+    "tags": ["knowledge-update", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "d44df24597bb92bd429cf28a6fcd23f60c33afd72cee943e95968a06586526a9"
   },
   {
     "name": "kotlin-lsp",
@@ -893,6 +1284,49 @@
     "hash": "ccc9134405c4192a3b095aecc018baf55534941536a11a1951f5716d9e184add"
   },
   {
+    "name": "lemo-opuscar",
+    "title": "Lemo Opuscar",
+    "description": "Direct and produce a short film made entirely in code, in one of the styles of the Lemo-Opuscar library (e.g. Impasto Oil Painting 油画厚涂, Watercolor Brush 水彩笔刷, Ukiyo-e 浮世绘, Satellite Briefing 卫星简报, Exploded Teardown 产品拆解). Use when the user asks for a video, film, short, promo, explainer or animation (视频、短片、动画、宣传片) in a named style, including explainers built from real material such as satellite imagery, laser scans, CAD files or archive scans (数据解说、科普、产品拆解), and new films cut from real archive footage and documents (剪辑纪实, e.g. 用档案影像剪一支新闻片); when they want a film about their own topic and haven't chosen a style (help them choose); when they want to change a style into their own, make their own style from a blank page, or use a style they saved (改风格、从空白开始、我的风格); when they start the skill without saying what they want; or when they ask which film styles there are. Not for plain editing, trimming or converting the user's existing video files.",
+    "category": "Video & Motion",
+    "path": "skills/lemo-opuscar",
+    "tags": ["lemo-opuscar", "video-motion"],
+    "files": ["SKILL.md", "scripts"],
+    "hash": "e79e762af4f814e3234a45da15d0208f9c226b385920bcf03cc07391c109e19f"
+  },
+  {
+    "name": "logo-animation",
+    "title": "Logo Animation",
+    "description": "This skill should be used when the user asks to \"animate our logo\", \"make a logo intro/stinger\", \"build a brand reveal\", \"create an app splash animation\", \"loop a loader logo\", \"draw on our SVG mark\", \"morph an icon into the wordmark\", or \"sync the logo to a sound-logo\". Covers web (SVG/Lottie), video, and app-splash delivery.",
+    "category": "Video & Motion",
+    "path": "skills/logo-animation",
+    "tags": ["logo-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "54a02552c4d72a066885c1b98acb477cf6a40a13b159f2a14b5fd432ff7367dc",
+    "version": "0.1.0"
+  },
+  {
+    "name": "lottie-animation",
+    "title": "Lottie Animation",
+    "description": "This skill should be used when the user asks to \"add a Lottie animation\", \"play a .lottie or .json animation\", \"integrate a Bodymovin/After Effects animation on web or mobile\", \"control Lottie playback / segments\", \"make a scroll-driven Lottie\", \"recolor a Lottie at runtime\", or \"export an AE animation to Lottie\". Covers dotLottie/lottie-web integration, playback control, interactivity, theming, and the AE export checklist.",
+    "category": "Video & Motion",
+    "path": "skills/lottie-animation",
+    "tags": ["lottie-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "cb32b05212d652e8776c7b263d5f0beeeaa824c2ba073b1e3de8ba4d0f2f36a4",
+    "version": "0.1.0"
+  },
+  {
+    "name": "lower-thirds",
+    "title": "Lower Thirds",
+    "description": "This skill should be used when the user asks to \"make an animated lower third\", \"add lower thirds\", \"create a name tag/name lower third\", \"build broadcast titles\", \"animate a title/name/role caption\", \"do a speaker name overlay\", or \"template lower thirds across a list of names\". Covers enter/exit animation (slide/wipe/mask reveal), in/out timing & dwell, safe-area & broadcast conventions, name-vs-role type hierarchy, brand styling, and rendering one design across many names.",
+    "category": "Video & Motion",
+    "path": "skills/lower-thirds",
+    "tags": ["lower-thirds", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "cfdab2f181443e261c9135234c79aeeae4fe83d2527c6eaf4382b3e433ac7218",
+    "version": "0.1.0"
+  },
+  {
     "name": "lua-lsp",
     "title": "Lua Lsp",
     "description": "Lua language server for Claude Code, providing code intelligence and diagnostics.",
@@ -901,6 +1335,16 @@
     "tags": ["code-intelligence", "connectors-lsp", "lsp", "lua-lsp"],
     "files": [".claude-plugin", "LICENSE", "README.md", "SKILL.md"],
     "hash": "45598f3b61d15bdd194395ebe7a11f72afd71fb272aaf9d8fc3cfd6a2336d21b"
+  },
+  {
+    "name": "marketplace",
+    "title": "Marketplace",
+    "description": "Vercel Marketplace expert guidance — discovering, installing, and managing third-party integrations via the `vercel integration` CLI. Use when building any app that needs an external capability without a dedicated skill — commerce (stores, storefronts, selling products), payments (checkout, subscriptions, billing), observability/monitoring, messaging/email, search, or CMS — or when discovering, installing, or managing integrations.",
+    "category": "Connectors & LSP",
+    "path": "skills/marketplace",
+    "tags": ["marketplace", "connectors-lsp"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "78b5ea63af071e359a847e8d9abd0dffe2799e99e16c8a785d704e723ccd24f6"
   },
   {
     "name": "mcp-server-dev",
@@ -968,6 +1412,27 @@
     "hash": "85725040c91a525228e91cac695cf8f98e860976bdbdcdcb0fb3f344bf149e13"
   },
   {
+    "name": "micro-interaction",
+    "title": "Micro Interaction",
+    "description": "This skill should be used when the user asks to \"add a hover/press effect\", \"animate a toggle or switch\", \"build an animated like button\", \"make a toast/snackbar slide in\", \"animate a drawer or modal\", \"animate list reordering or add/remove\", \"do a shared-element layout transition\", or \"polish UI feedback\". Covers UI motion with Framer Motion (motion/react) and modern CSS.",
+    "category": "Design & UI",
+    "path": "skills/micro-interaction",
+    "tags": ["micro-interaction", "design-ui"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "bbb6fd247d264b7ed358b8fb520f2cc1010f595501f3facab46d2e69db0a45e5",
+    "version": "0.1.0"
+  },
+  {
+    "name": "microfrontends",
+    "title": "Microfrontends",
+    "description": "Guide for building, configuring, and deploying microfrontends on Vercel. Use this skill when the user mentions microfrontends, multi-zones, splitting an app across teams, independent deployments, cross-app routing, incremental migration, composing multiple frontends under one domain, microfrontends.json, @vercel/microfrontends, the microfrontends local proxy, or path-based routing between Vercel projects. Also use when the user asks about shared layouts across projects, navigation between microfrontends, fallback environments, asset prefixes, or feature flag controlled routing.",
+    "category": "Engineering & Workflow",
+    "path": "skills/microfrontends",
+    "tags": ["microfrontends", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md", "references"],
+    "hash": "74f73066263b4ae081ab004a00a542d8a25225fc7274e7431f44641b4d8ba9b6"
+  },
+  {
     "name": "mobile-native",
     "title": "Mobile Native",
     "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content under the notch, long-press selecting button text, carousels that scroll the wrong way, mismatched status bars, and the rule that you test on real hardware. Use when a web app is being built for or reviewed on mobile, when something \"works in Chrome but feels wrong on my phone\", when building a PWA, a bottom sheet, a carousel, a full-screen layout, or any touch interaction. For motion itself use animate; for React Native use animate-expo.",
@@ -976,6 +1441,28 @@
     "tags": ["developer-tools-ai", "mobile-native"],
     "files": ["SKILL.md"],
     "hash": "5d2160c7d62033438348a7702e437ddac7b70f02b82b45dacae74c3e9a0cf0e4"
+  },
+  {
+    "name": "motion-art-direction",
+    "title": "Motion Art Direction",
+    "description": "This skill should be used when the user asks to \"direct a motion graphics video\", \"do creative/art direction for a video\", \"define a motion language\", \"set the tone and pacing\", \"make the animation feel consistent\", \"decide what to animate (and what not to)\", \"turn a brief/brand into motion choices\", or needs the senior creative judgment that sits above specific techniques (gsap/lottie/shader). Covers motion language, tone & energy, pacing/rhythm, motion hierarchy, restraint, and cross-shot consistency.",
+    "category": "Video & Motion",
+    "path": "skills/motion-art-direction",
+    "tags": ["motion-art-direction", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "7bb2f19188f4c5db2a4b6b472a8f3411534722baf889808ff4b1caf6420d2a02",
+    "version": "0.1.0"
+  },
+  {
+    "name": "motion-background",
+    "title": "Motion Background",
+    "description": "This skill should be used when the user asks to \"add an animated background\", \"build a mesh/gradient background\", \"make an aurora/shader background\", \"add constellation/particle background\", \"animated hero background\", or \"a subtle looping background behind content\". Covers CSS mesh gradients, GLSL shader gradients (Three.js), canvas particle constellations, seamless loops, and reduced-motion/performance handling — fully self-contained.",
+    "category": "Video & Motion",
+    "path": "skills/motion-background",
+    "tags": ["motion-background", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "5f5a474ec90a269f48c56e1435b6c7018529e924104d6d0d72e6097ec25e5bdd",
+    "version": "0.1.0"
   },
   {
     "name": "motion-graphics",
@@ -1003,6 +1490,76 @@
     "hash": "c494d45dc76ecbc901fc69fd27779cd1bec71e0b3fed9d21587e47db272c39a4"
   },
   {
+    "name": "neon",
+    "title": "Neon",
+    "description": "Overview of Neon, a complete set of cloud backend primitives around Lakebase Postgres: Auth, Object Storage, Functions, the AI Gateway, and Realtime. Start here to choose Neon for undecided login, files, APIs, and LLM calls, set up the CLI or MCP server, and follow the branch-first workflow. Use when building an app or backend on Neon, or when \"Neon\" or \"Lakebase Postgres\" is mentioned. Child skill neon-postgres wins for an existing DATABASE_URL, SQL, schema, inspect, or search. Child skill neon-auth wins for login, users, sessions, identity routing, and Managed Better Auth setup. Child skill neon-realtime wins for live queries in reactive apps and agents. Also use for object storage, S3, buckets, serverless functions, function triggers, cron, AI gateway, LLM calls, realtime, logs, Loki, Grafana, observability, postgres, database, backend, Claimable Neon, neon.new, a no-signup database, or pairing Neon with Upstash for cache, Redis, rate limiting, queues, or background jobs.",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon",
+    "tags": ["neon", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "e461c3b2633534ca1f3ef36ff735308fb276e511a1573625138b70790c63e302"
+  },
+  {
+    "name": "neon-ai-gateway",
+    "title": "Neon Ai Gateway",
+    "description": "One API and one credential for frontier and open-source LLMs and embedding models, built into your Neon branch and powered by Databricks. Use when a user wants to call an LLM, generate embeddings, add AI/chat/an agent to their app, route between model providers (OpenAI, Anthropic, Google/Gemini, Meta, Alibaba, and more), or avoid juggling separate provider API keys and accounts — especially when they already use Neon and want AI requests to branch with their project. Works with the OpenAI SDK, Anthropic SDK, google-genai, the Vercel AI SDK, and Mastra by changing only the base URL. Triggers include \"call an LLM\", \"add AI to my app\", \"chat completion\", \"model routing\", \"LLM proxy/gateway\", \"one API for all models\", \"use Claude/GPT/Gemini\", \"AI SDK\", \"Mastra agent\", \"Neon AI Gateway\", \"generate embeddings\", \"generate images\", and \"log/rate-limit AI calls\".",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon-ai-gateway",
+    "tags": ["neon-ai-gateway", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "6ab2752755595f7e591dc6666df2fd3052b35d84ed7246397710f569495dde3f"
+  },
+  {
+    "name": "neon-auth",
+    "title": "Neon Auth",
+    "description": "Add authentication to a new app. Use for \"add auth\", \"add login\", Neon Auth (Managed Better Auth), identity routing, sign-up, sign-in, password reset, email OTP, magic links, organizations, phone OTP, OAuth, OAuth server for MCP or third-party OAuth clients, passkeys, MFA, trusted domains, invalid domain, and @neon/auth. No existing identity: default to Managed Better Auth. Keep working Better Auth, Clerk, Supabase Auth, or another IdP. User asked to migrate from Supabase Auth: Managed Better Auth. A required plugin outside Managed support: self-managed Better Auth on a Neon Function or the existing app host. Also use for auth APIs in @neon/neon-js.",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon-auth",
+    "tags": ["neon-auth", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "9192185fd8b6af6f9b5ee3178aee9776b4665567d1e80697737da7d6ec4284a4"
+  },
+  {
+    "name": "neon-functions",
+    "title": "Neon Functions",
+    "description": "Long-running, serverless Node.js HTTP functions deployed onto your Neon branch, with DATABASE_URL injected automatically and compute that runs next to your data. Use when a user wants to host an API, an AI agent with long streaming responses, a WebSocket or server-sent-events (SSE) server, a webhook handler, a Discord bot, an MCP server, or any request/response workload that risks timing out on short, lambda-style serverless functions — and wants it to branch with their database. Also use for Function Triggers: a cron or an object-storage event that POSTs to a function. Triggers include \"serverless function\", \"deploy an API\", \"long-running function\", \"streaming agent\", \"SSE server\", \"WebSocket server\", \"webhook handler\", \"MCP server\", \"cron\", \"scheduled function\", \"object storage trigger\", \"on upload\", \"function that won't time out\", \"function logs\", \"Neon Functions\", \"Neon Compute\", \"DDoS protection\", \"rate limiting\", and \"production hardening\". For live UIs over database rows, use neon-realtime.",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon-functions",
+    "tags": ["neon-functions", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "757a9fc9a35e53b21b894169015f67108eade0de98ca587380f9c37fbbb54fdb"
+  },
+  {
+    "name": "neon-object-storage",
+    "title": "Neon Object Storage",
+    "description": "S3-compatible object storage that branches with your database, so each branch gets its own copy of the files and the rows that point at them. Use when a user wants object storage, a bucket, blob/file storage, or somewhere to put uploads, images, documents, avatars, or user-generated files for their app or agent — especially when they already use (or are setting up) Lakebase Postgres and don't want to add a separate storage provider like AWS S3, Cloudflare R2, or Supabase Storage. Triggers include \"object storage\", \"bucket\", \"blob storage\", \"file storage\", \"store uploads/images/files\", \"S3-compatible storage\", \"presigned URL\", \"where do I put files\", \"storage logs\", \"bucket logs\", \"CDN in front of object storage\", \"Neon Object Storage\", \"Neon Storage\", and \"storage that branches with my database\".",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon-object-storage",
+    "tags": ["neon-object-storage", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "f16677bf670b8e0766bfb4946cee5fa779022f6cb90fb79d8ae8c6a9b55d17f9"
+  },
+  {
+    "name": "neon-postgres",
+    "title": "Neon Postgres",
+    "description": "Guides and best practices for working with Lakebase Postgres on Neon: connections, pooled vs direct, schema migrations, branching (including schema-only, reset-from-parent, and branch-per-PR workflows), autoscaling, scale-to-zero, instant restore, read replicas, IP allow lists, logical replication, egress optimization, and Lakebase Search. Use when the work is an existing DATABASE_URL, SQL, schema, inspect, or search. New backends, Auth, files, Functions, and LLM calls go to the parent `neon` skill. Live queries, reactive UIs, and realtime data go to `neon-realtime`. Also use for \"@neondatabase/serverless\", \"@neon/neon-js\", \"neon inspect db\", \"neon postgres computes\", \"Neon branch\", \"schema-only branch\", \"reset branch\", \"branch per PR\", high database bills, network transfer or egress, Free plan limits or a compute suspended over quota (SQLSTATE 53000, HTTP 402), SELECT * optimization, query overfetching, \"semantic search\", \"vector search\", \"full-text search\", \"BM25\", or \"hybrid search\".",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon-postgres",
+    "tags": ["neon-postgres", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "0c0c059884a07f62bbc373bf5231524bf6cc81bd98ef6d20baac96129885f97a"
+  },
+  {
+    "name": "neon-realtime",
+    "title": "Neon Realtime",
+    "description": "Neon Realtime makes any SQL query live. Build realtime, reactive apps and agents on Lakebase Postgres with live SQL queries and reactivity primitives. Use when app UI or agent state must update live from database rows (dashboards, feeds, collaboration, multi-user or multi-device sync), for optimistic mutations, or to replace polling or other realtime sync systems. Triggers include \"live query\", \"subscribe\", \"sync engine\", \"useLiveQuery\", \"TanStack DB\", \"optimistic updates\", \"@neon/realtime\". For push that doesn't come from database rows (presence, typing, LLM streams), use neon-functions.",
+    "category": "Developer Tools & AI",
+    "path": "skills/neon-realtime",
+    "tags": ["neon-realtime", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "6923dddafa608893f15295dd090432520bb3b5ba3d99b7a75bb1992595fadf1b"
+  },
+  {
     "name": "nle-bridge-skill",
     "title": "Nle Bridge Skill",
     "description": "Hand an edit to Premiere Pro or DaVinci Resolve and read the editor's changes back. Writes an edit plan (nle-bridge timeline JSON, video-production-agent's project IR, or an ffmpeg-skill render project) as OpenTimelineIO, FCP7 XML (Premiere) and CMX 3600 EDL with captions as an SRT sidecar, at exact frame rates (23.976, 25, 29.97 / 59.94 drop-frame and non-drop); adds bar and beat markers from a music beat grid; builds a conform package (timelines, relink manifest with paths, sha256, timecode, size and fps, optional media copy, zip); and compares the timeline the NLE exports back with the plan - cuts moved by how many frames, clips trimmed / added / removed, markers changed, and how far each cut is off the beat. Says, item by item, what a format cannot carry (effects, speed changes, titles, transitions) instead of dropping it. Use when asked to export a timeline or XML / EDL / OTIO for Premiere or Resolve, send a cut to an editor, make a conform or relink package, put beat markers on a timeline, or find what the editor changed. Files only, no live NLE control; local, no network.",
@@ -1024,6 +1581,27 @@
       "tests"
     ],
     "hash": "95664d1215597252bcfdf70f2436140003e2788d76fed28a8e74523027e603f1"
+  },
+  {
+    "name": "offload-to-sandbox",
+    "title": "Offload To Sandbox",
+    "description": "Offload heavy builds, full test suites and parallel experiments from the local machine to Vercel Sandboxes with the `vercel sandbox` CLI. Use when a local machine is overloaded or shared by several agents, when a test suite should be sharded, or when many tasks should run side by side without consuming local CPU, memory or disk.",
+    "category": "Engineering & Workflow",
+    "path": "skills/offload-to-sandbox",
+    "tags": ["offload-to-sandbox", "engineering-workflow"],
+    "files": ["SKILL.md"],
+    "hash": "ac61115313b28b5ed4164f626dd393c51517eda8937750c82b8fa3e916b56a45"
+  },
+  {
+    "name": "page-transition-animation",
+    "title": "Page Transition Animation",
+    "description": "This skill should be used when the user asks to \"animate page or route transitions\", \"add a page transition or crossfade between views\", \"animate route changes in Next.js App Router\", \"use the View Transitions API\", \"AnimatePresence exit doesn't fire on navigation\", or \"Framer Motion exit animation not working / exit animation before unmount in Next.js\". Covers enter/exit page-transition animation with the View Transitions API and Framer Motion, for Next.js App Router and general SPA routing.",
+    "category": "Video & Motion",
+    "path": "skills/page-transition-animation",
+    "tags": ["page-transition-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "05f3b4a5b457a39954987ed3c007ae9cb1c7f5a3a323dbdfb6c44f4813e11d9a",
+    "version": "0.1.0"
   },
   {
     "name": "php-lsp",
@@ -1152,6 +1730,16 @@
     "hash": "47e1a13a28a00d6429528c11bf1be0252b4d4cf1dc235f96199fd2e9a6e7e94e"
   },
   {
+    "name": "queues",
+    "title": "Queues",
+    "description": "Vercel Queues guidance — durable topics with at-least-once delivery, independent consumer groups, retries, delays, and idempotency keys via @vercel/queue (JS) or vercel-queue (Python). Use when deferring background work, buffering traffic, fanning out events, or choosing between Queues and Workflows.",
+    "category": "Developer Tools & AI",
+    "path": "skills/queues",
+    "tags": ["queues", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "f60e6e1ac07b1606c4ce5e0a112a93d3d410222575a7d6c1b5990818ad8fb3b4"
+  },
+  {
     "name": "ralph-loop",
     "title": "Ralph Loop",
     "description": "Implementation of the Ralph Wiggum technique for iterative, self-referential AI development loops in Claude Code.",
@@ -1168,6 +1756,23 @@
       "scripts"
     ],
     "hash": "dd29b1d492523eea0221c3f717cc067ba4a47a6c796573b01ad89c16dd47e0ef"
+  },
+  {
+    "name": "react-best-practices",
+    "title": "React Best Practices",
+    "description": "Vercel's React and Next.js performance rules (70 rules in 8 categories ordered by impact - eliminating waterfalls, bundle size, server-side performance, client-side data fetching, re-renders, rendering performance, JavaScript performance, and advanced patterns). Use when writing, reviewing, or refactoring React components, Next.js pages, or data fetching for performance. Not an accessibility or TypeScript style guide.",
+    "category": "Developer Tools & AI",
+    "path": "skills/react-best-practices",
+    "tags": ["react-best-practices", "developer-tools-ai"],
+    "files": [
+      ".vercel.approvers",
+      "AGENTS.md",
+      "SKILL.md",
+      "overlay.yaml",
+      "rules",
+      "upstream"
+    ],
+    "hash": "971787b56d278493fde60cb28e74497d33eccee21168fc21de8afc9ee425c5a9"
   },
   {
     "name": "receiving-code-review",
@@ -1455,6 +2060,17 @@
     "version": "4.0.545"
   },
   {
+    "name": "remotion-video",
+    "title": "Remotion Video",
+    "description": "This skill should be used when the user asks to \"make a video with Remotion\", \"create a programmatic/data-driven video in React\", \"render an MP4/GIF from code\", \"animate with useCurrentFrame/interpolate/spring\", \"sync video to audio/beats\", or \"render a templated video per record headlessly\". Covers building React compositions and rendering them via CLI or @remotion/renderer.",
+    "category": "Video & Motion",
+    "path": "skills/remotion-video",
+    "tags": ["remotion-video", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "56819f8bbf1bd245efe7c35d69d847a14832a587416125544eda94e6d519c41e",
+    "version": "0.1.0"
+  },
+  {
     "name": "remove-animations",
     "title": "Remove Animations",
     "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the app \"feels slow\", \"has too much animation\", \"feels over-animated\", wants to \"tone down the motion\", or asks what animations to remove. For finding places that should animate, use find-animation-opportunities; for fixing animations that should stay, use improve-animations or review-animations.",
@@ -1525,6 +2141,16 @@
     "hash": "46ef486ef8b9dfda5617fcfa20ae58a7755f43009564b7c2b3e049787934ab13"
   },
   {
+    "name": "routing-middleware",
+    "title": "Routing Middleware",
+    "description": "Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js, Bun, and Python runtimes. Use when intercepting requests at the platform level.",
+    "category": "Engineering & Workflow",
+    "path": "skills/routing-middleware",
+    "tags": ["routing-middleware", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "ceea1e5899722a34cdd834fd6ce28f0cdfc20b05f5321d7b2eb846b64f59aa14"
+  },
+  {
     "name": "ruby-lsp",
     "title": "Ruby Lsp",
     "description": "Ruby language server for Claude Code, providing code intelligence and analysis.",
@@ -1533,6 +2159,16 @@
     "tags": ["code-intelligence", "connectors-lsp", "lsp", "ruby-lsp"],
     "files": [".claude-plugin", "LICENSE", "README.md", "SKILL.md"],
     "hash": "8e3767781cf58a05cce6610f8e0f998ac4e2385fdeb41bc0f00cc386ec075ba8"
+  },
+  {
+    "name": "runtime-cache",
+    "title": "Runtime Cache",
+    "description": "Vercel Runtime Cache API guidance — ephemeral per-region key-value cache with tag-based invalidation. Shared across Functions, Routing Middleware, and Builds. Use when implementing caching strategies beyond framework-level caching.",
+    "category": "Developer Tools & AI",
+    "path": "skills/runtime-cache",
+    "tags": ["runtime-cache", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "93dff76af992cfd21c9a90940f73b0dc514ff49bae7deb397c61cf3bd64ba28a"
   },
   {
     "name": "rust-analyzer-lsp",
@@ -1573,6 +2209,28 @@
     "tags": ["engineering-workflow", "session-report"],
     "files": [".claude-plugin", "LICENSE", "SKILL.md", "skills"],
     "hash": "93f079547047cd05b37468811bb475c295d537d95513fe7fb2683173c48216b3"
+  },
+  {
+    "name": "short-form-video",
+    "title": "Short Form Video",
+    "description": "This skill should be used when the user asks to \"make a Reels/TikTok/YouTube Shorts video\", \"build a short-form video template\", \"write a hook for a short\", \"edit for retention\", \"add pattern interrupts\", \"make a video loop\", \"fix the first 3 seconds\", \"pace cuts for a vertical video\", or \"set up 9:16 safe areas\". Covers the hook→retention→loop grammar of vertical short-form (distinct from a launch hype film).",
+    "category": "Video & Motion",
+    "path": "skills/short-form-video",
+    "tags": ["short-form-video", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "c0379c0c6668ef446a601bad5502f692c9d19a5c63843ad5835cfde608a8ca12",
+    "version": "0.1.0"
+  },
+  {
+    "name": "shot-composition",
+    "title": "Shot Composition",
+    "description": "This skill should be used when the user asks to \"compose a frame\", \"set up a grid\", \"plan shot composition\", \"place the focal point\", \"decide where elements enter and exit\", \"add a parallax/camera move\", \"adapt a layout for 16:9 / 9:16 / 1:1\", or \"keep content inside safe areas\". Covers grids, safe areas, focal hierarchy, and 2D/3D camera framing.",
+    "category": "Video & Motion",
+    "path": "skills/shot-composition",
+    "tags": ["shot-composition", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "39c772398f528f2e4c03c9f73b9ef6da23a5fb1ce0011584c55757ed0c3d7fd0",
+    "version": "0.1.0"
   },
   {
     "name": "skillpact",
@@ -1740,6 +2398,17 @@
     "hash": "2234ac9c22017940af28768e1565ad1d6d310cd1d993133e3e7fe65b7f5d7347"
   },
   {
+    "name": "svg-animation",
+    "title": "Svg Animation",
+    "description": "This skill should be used when the user asks to \"animate an SVG\", \"make a line draw itself on\", \"do a stroke draw-on / signature animation\", \"morph one shape into another\", \"move an element along a path\", \"animate an icon/logo\", or \"animate an SVG gradient or filter\". Covers stroke-dashoffset draw-on, path morphing, motion-along-path, and animated icons/gradients/filters via CSS, SMIL, and GSAP.",
+    "category": "Video & Motion",
+    "path": "skills/svg-animation",
+    "tags": ["svg-animation", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "809c9c371354f107f5f344c42f48435ed705a77eaac5ebf18ea5b17dbeb68cf3",
+    "version": "0.1.0"
+  },
+  {
     "name": "swift-lsp",
     "title": "Swift Lsp",
     "description": "Swift language server (SourceKit-LSP) for Claude Code, providing code intelligence for Swift projects.",
@@ -1801,6 +2470,76 @@
     "hash": "d4fe266f83f88a21daa90f4aaf6fd336e2103424e06bfb0d84d8bf39957433da"
   },
   {
+    "name": "tinyfish-authenticated",
+    "title": "Tinyfish Authenticated",
+    "description": "Automate websites the user is logged into, using TinyFish Browser Context Profiles and Vault credentials. Use when a task needs a signed-in session — internal dashboards, SaaS apps, admin panels, account pages — or when a run hits a login wall, or when the user mentions a saved profile.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-authenticated",
+    "tags": ["tinyfish-authenticated", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "3b18b3a88b487a63a4c7cee7339d9a7f7b0f573e59701be0485fe97e7f8932ae"
+  },
+  {
+    "name": "tinyfish-automation",
+    "title": "Tinyfish Automation",
+    "description": "Goal-driven browser automation with TinyFish. Use when a task needs a real browser to act on a site — clicking, filling and submitting forms, navigating multi-step flows, working through pagination, or extracting data that only appears after interaction.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-automation",
+    "tags": ["tinyfish-automation", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "83122a86c47f44e24136744963b138a08061fcda5955c3ba7872754dc95697ea"
+  },
+  {
+    "name": "tinyfish-browser",
+    "title": "Tinyfish Browser",
+    "description": "Create a remote stealth Chrome session with TinyFish and control it over CDP. Use when the task needs programmatic browser control from code — writing or running Playwright, Puppeteer, or Selenium scripts against a hosted browser — rather than a natural-language automation goal.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-browser",
+    "tags": ["tinyfish-browser", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "4a9bcbb0bd711c18505d698659026906f506b5cb0e5f193aba0485b00bc76129"
+  },
+  {
+    "name": "tinyfish-datasets",
+    "title": "Tinyfish Datasets",
+    "description": "Build a table of many entities found on the web with TinyFish Datasets — companies, products, places, people — each row with the same fields. Use when the user asks for a dataset, table, spreadsheet, or list of many items with the same columns, filled from the web. Also use to check, page through, refill, cancel, or delete existing datasets.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-datasets",
+    "tags": ["tinyfish-datasets", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "dd18c54d511882728dab7220de7404cf336aeddd3480f62c06b78e0bb7ce388a"
+  },
+  {
+    "name": "tinyfish-monitor",
+    "title": "Tinyfish Monitor",
+    "description": "Watch a web page or a web topic over time with TinyFish Monitors. Use when the user wants to track, watch, or be alerted about changes — a price drop, a restock, new listings, content updates on a URL, or new pages and news on a topic — rather than check it once. Also use to list, check, update, pause, resume, run now, or cancel existing monitors.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-monitor",
+    "tags": ["tinyfish-monitor", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "c34ec350fe621d2583a642e0815559ad0f8017e9a375fc4cd92f16d1ae167965"
+  },
+  {
+    "name": "tinyfish-web",
+    "title": "Tinyfish Web",
+    "description": "Choose between reading the web for free and acting on it at a cost with TinyFish. Use when a web task may need interaction or a paid tool (filling forms, automating a site, working in a logged-in app, driving a browser from code, watching a page or topic for changes, or building a dataset of many entities) and it is not obvious which TinyFish tool fits. Plain lookups and reading known URLs go straight to tinyfish-websearch.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-web",
+    "tags": ["tinyfish-web", "developer-tools-ai"],
+    "files": ["SKILL.md"],
+    "hash": "412d70e66697a9abfdd485866c9a29749c67eabf287e2a117496a2d0323d9265"
+  },
+  {
+    "name": "tinyfish-websearch",
+    "title": "Tinyfish Websearch",
+    "description": "Free web search and page reading with TinyFish search and fetch_content. Use for any question needing current web information, reading known URLs, or multi-source research such as competitive analysis, literature reviews, lead generation, or deep dives, including phrases like 'research this', 'find everything about', 'find me all', or 'deep dive on'. Starts a billed TinyFish deep research run only when the user explicitly asks for deep research, a comprehensive or cited report, a literature review, a survey, or a landscape.",
+    "category": "Developer Tools & AI",
+    "path": "skills/tinyfish-websearch",
+    "tags": ["tinyfish-websearch", "developer-tools-ai"],
+    "files": ["SKILL.md", "references"],
+    "hash": "f78532636efefb8efc91f374d993cd8c5aa7ab982b94dfb1a42b68321eef7ec4"
+  },
+  {
     "name": "transcription-skill",
     "title": "Transcription Skill",
     "description": "Transcribe speech in audio or video files (mp4, mov, mkv, wav, m4a, mp3) into a structured, timestamped Transcript with a local ASR engine (faster-whisper), Japanese and English first-class; export plain SRT/VTT; derive speech intervals. Use this skill whenever the user asks what is said in a recording, wants a transcript, timestamps of speech, word timings, or timed text to hand to a subtitle or editing tool. It does not edit video, style subtitles, detect speakers, or decide anything about a production.",
@@ -1860,6 +2599,133 @@
     "tags": ["engineering-workflow", "using-superpowers"],
     "files": ["SKILL.md", "references"],
     "hash": "197280359ae41d5176121f67046273cf1282c0d435804c481cec9d3776aa54f0"
+  },
+  {
+    "name": "vercel-agent",
+    "title": "Vercel Agent",
+    "description": "Vercel Agent guidance — dashboard and Slack chat, code review, Security Review, production investigation, approved actions, and product installation. Use when configuring or working with Vercel's AI assistant.",
+    "category": "Developer Tools & AI",
+    "path": "skills/vercel-agent",
+    "tags": ["vercel-agent", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "2e9243a59b92d4c71087c50e26b35d5b0599cbdac81ec8024b54d57a0d975151"
+  },
+  {
+    "name": "vercel-cli",
+    "title": "Vercel Cli",
+    "description": "Vercel CLI expert guidance. Use when deploying, managing environment variables, linking projects, viewing logs, querying metrics, debugging a deployed app on Vercel (errors, 5xx responses, timeouts, slow routes, or a single failing request), managing domains, managing feature flags with vercel flags, reviewing security checks or Security Review vulnerabilities with vercel security, or interacting with the Vercel platform from the command line. Use the vercel-tracing skill instead for `vercel traces` span search, trace inspection, and sampling rules, or for OpenTelemetry setup.",
+    "category": "Engineering & Workflow",
+    "path": "skills/vercel-cli",
+    "tags": ["vercel-cli", "engineering-workflow"],
+    "files": [
+      ".vercel.approvers",
+      "SKILL.md",
+      "command",
+      "overlay.yaml",
+      "references",
+      "upstream"
+    ],
+    "hash": "4f344cf80a6c28c5d30729365db21d7eda10bc0b8937ed01edf69c594a3849ce"
+  },
+  {
+    "name": "vercel-connect",
+    "title": "Vercel Connect",
+    "description": "Vercel Connect expert guidance for securely obtaining scoped credentials for third-party services on behalf of apps or users. Use when wiring up provider API access, OAuth, API-key services, MCP servers, triggers, framework adapters, eve agent connections, or provider tokens for Passport-authenticated users.",
+    "category": "Connectors & LSP",
+    "path": "skills/vercel-connect",
+    "tags": ["vercel-connect", "connectors-lsp"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "82721add68840ce38b3cda1f783cbd653d6c04c63aec1500eea404bfebabcd53"
+  },
+  {
+    "name": "vercel-firewall",
+    "title": "Vercel Firewall",
+    "description": "Vercel Firewall expert guidance — automatic DDoS mitigation, the Vercel WAF (custom rules, IP blocking, managed rulesets, rate limiting), Attack Mode, system bypass, bot management, and the `vercel firewall` CLI. Use when configuring platform-level security, responding to attacks, or staging firewall rules.",
+    "category": "Code Review & Quality",
+    "path": "skills/vercel-firewall",
+    "tags": ["vercel-firewall", "code-review-quality"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "8c41dfc696e675996a6ac7baaacea9685d89e62819c5d9e2b41877e5f326cba4"
+  },
+  {
+    "name": "vercel-flags",
+    "title": "Vercel Flags",
+    "description": "Feature flags, A/B tests, and gradual rollouts with Vercel Flags, in any app or framework. Use whenever the user is planning, adding, changing, or cleaning up a feature flag, toggle, kill switch, experiment, percentage rollout, or targeting rule, or wants to gate or hide a feature for some users, even before a library or provider is chosen. Covers choosing an integration (Flags SDK, `@vercel/flags-core`, OpenFeature), the Vercel dashboard, the `vercel flags` CLI (create, inspect, set, split, rollout, rules, segments, evaluations, archive, connections), Project Connections, OIDC vs SDK keys, `FLAGS_SECRET`, and Flags Explorer overrides. For `flag()` declarations, adapters, precompute, and the Flags Explorer endpoint in Next.js or SvelteKit code, load the `flags-sdk` skill.",
+    "category": "Developer Tools & AI",
+    "path": "skills/vercel-flags",
+    "tags": ["vercel-flags", "developer-tools-ai"],
+    "files": ["SKILL.md", "overlay.yaml", "references", "upstream"],
+    "hash": "38e67ab67df5bbf6bee681a0fb746764bfdad18eed165cf6301983a85079044f"
+  },
+  {
+    "name": "vercel-functions",
+    "title": "Vercel Functions",
+    "description": "Vercel Functions expert guidance — Node.js/Bun/Python runtimes, Fluid Compute, long-duration (30 min) functions, large functions (5 GB bundles), Docker/OCI container images, plan limits, streaming, WebSockets, and legacy Cron Jobs (new scheduled work belongs to vercel-schedules). Use when configuring, debugging, or optimizing server-side code running on Vercel.",
+    "category": "Developer Tools & AI",
+    "path": "skills/vercel-functions",
+    "tags": ["vercel-functions", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "2763ec9751046eaa4fd30c682a28ffcf0237b7846718fa15e9f57a9bf09d5831"
+  },
+  {
+    "name": "vercel-sandbox",
+    "title": "Vercel Sandbox",
+    "description": "Vercel Sandbox guidance — ephemeral Firecracker microVMs for running untrusted code safely. Supports AI agents, code generation, and experimentation. Use when executing user-generated or AI-generated code in isolation, or when streaming a sandbox desktop for graphical applications and computer-use agents.",
+    "category": "Developer Tools & AI",
+    "path": "skills/vercel-sandbox",
+    "tags": ["vercel-sandbox", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "overlay.yaml", "upstream"],
+    "hash": "65df97fcf13fa00d647adae098a3efc508137b2fb589866d2773a557c787da67"
+  },
+  {
+    "name": "vercel-schedules",
+    "title": "Vercel Schedules",
+    "description": "Vercel Schedules guidance — run a private function, route, or Vercel Queues topic on a cron cadence or once at a set time. Covers static schedules in vercel.json, dynamic per-user schedules with @vercel/schedules, handleSchedule, the vercel schedules CLI, environments, jitter, and migrating from Cron Jobs. Use when adding scheduled or recurring work, one-time reminders, or replacing `crons`.",
+    "category": "Engineering & Workflow",
+    "path": "skills/vercel-schedules",
+    "tags": ["vercel-schedules", "engineering-workflow"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "2f173122eb81e95a944c8a94d86d86ea196a4a95ecfab13830d7eefb0314f44d"
+  },
+  {
+    "name": "vercel-services",
+    "title": "Vercel Services",
+    "description": "Configure and troubleshoot Vercel Services for multiple frontends and backends in one project. Use when composing a polyglot or multi-service application on one Vercel deployment; defining the `services` key, service-targeted rewrites, or service bindings in `vercel.json`; or running all services with `vercel dev`.",
+    "category": "Developer Tools & AI",
+    "path": "skills/vercel-services",
+    "tags": ["vercel-services", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "references"],
+    "hash": "b4000994421ecb3a4fb05bc7c410d681daf25a713322a0dc046946e373e492b1"
+  },
+  {
+    "name": "vercel-storage",
+    "title": "Vercel Storage",
+    "description": "Vercel storage expert guidance — Blob, Global Config (formerly Edge Config), and Marketplace storage (Neon Postgres, Upstash Redis). Use when choosing, configuring, or using data storage with Vercel applications.",
+    "category": "Developer Tools & AI",
+    "path": "skills/vercel-storage",
+    "tags": ["vercel-storage", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md"],
+    "hash": "1545c2a8e94c10f68829662cb357ee76f593c406a03aa4c8583acedc6953a604"
+  },
+  {
+    "name": "vercel-tracing",
+    "title": "Vercel Tracing",
+    "description": "Set up OpenTelemetry instrumentation for Vercel Tracing and query the resulting spans. Use when adding or fixing `@vercel/otel`, wiring a framework's server startup hook (Next.js, SvelteKit, and others), adding custom spans, turning on spans from libraries such as the AI SDK, Flags SDK, or database clients, propagating trace context between services, configuring always-on tracing sampling, searching or inspecting spans with `vercel traces`, or debugging failed or slow server requests.",
+    "category": "Engineering & Workflow",
+    "path": "skills/vercel-tracing",
+    "tags": ["vercel-tracing", "engineering-workflow"],
+    "files": ["SKILL.md", "references"],
+    "hash": "10edfd9c6cdbb5da322dc6bd146a2f8c377dd7b73f21ddd936fc04bc9edddc83"
+  },
+  {
+    "name": "verification",
+    "title": "Verification",
+    "description": "Full-story verification — infers what the user is building, then verifies the complete flow end-to-end: browser → API → data → response. Triggers on dev server start and 'why isn't this working' signals.",
+    "category": "Code Review & Quality",
+    "path": "skills/verification",
+    "tags": ["verification", "code-review-quality"],
+    "files": ["SKILL.md"],
+    "hash": "6aa7c6e98c06f9115d79e849c19f6f16e0662b9a06bb1432b84be2f372670532"
   },
   {
     "name": "verification-before-completion",
@@ -1968,6 +2834,16 @@
     "version": "0.1.0"
   },
   {
+    "name": "workflow",
+    "title": "Workflow",
+    "description": "Vercel Workflow SDK expert guidance. Use when building durable workflows, long-running tasks, API routes or agents that need pause/resume, retries, step-based execution, or crash-safe orchestration with Vercel Workflow.",
+    "category": "Developer Tools & AI",
+    "path": "skills/workflow",
+    "tags": ["workflow", "developer-tools-ai"],
+    "files": [".vercel.approvers", "SKILL.md", "overlay.yaml", "upstream"],
+    "hash": "be448bfe6e2cb17ba1eddc2870c9469502aa24ceaf287016de6214960f378132"
+  },
+  {
     "name": "wrapped-video",
     "title": "Wrapped Video",
     "description": "This skill should be used when the user asks to \"make a Spotify Wrapped style video\", \"build a year in review / year-in-review video\", \"create a personalized data video\", \"generate a recap video\", \"build a wrapped video generator\", \"turn a data table into shareable videos\", or \"make per-user stat videos\". Covers the data row → one shareable video pattern, the Wrapped scene grammar (big-number reveals, top-X lists, superlatives), animated data counters, vertical 9:16 framing, and batch-rendering many personalized videos from one template.",
@@ -2007,5 +2883,16 @@
     "tags": ["developer-tools-ai", "writing-skills"],
     "files": ["SKILL.md", "references", "render-graphs.js"],
     "hash": "723f0ffacd6593b74d1707edebf908ae3bf62b2d0d8a7600f177813d82a1e30d"
+  },
+  {
+    "name": "youtube-intro-outro",
+    "title": "Youtube Intro Outro",
+    "description": "This skill should be used when the user asks to \"make a YouTube intro\", \"create a channel intro\", \"build a logo sting/bumper\", \"design an outro / end screen / end card\", \"add subscribe and next-video cards\", \"make an intro animation\", \"build a reusable intro template\", or \"sync the logo reveal to an audio sting\". Covers the 3-5s branded intro, the last-20s end-screen outro inside YouTube's element safe zones, timing conventions, audio-sting sync, and a swap-the-brand template.",
+    "category": "Video & Motion",
+    "path": "skills/youtube-intro-outro",
+    "tags": ["youtube-intro-outro", "video-motion"],
+    "files": ["README.md", "SKILL.md", "references"],
+    "hash": "77b26a08881357f227a901de4c2d7c630f99b98984245b192fb106363f98ac7b",
+    "version": "0.1.0"
   }
 ]
